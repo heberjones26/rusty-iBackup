@@ -1,0 +1,15 @@
+/target
+/.venv
+
+# Never commit anything that came out of a backup.
+/export
+/backups
+/notes.html
+/notes-photos
+AppDomain*/
+HomeDomain/
+CameraRollDomain/
+MediaDomain/
+*.sqlite
+*.sqlite-*
+*.db

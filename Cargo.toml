@@ -1,0 +1,25 @@
+[package]
+name = "iphone-backup"
+version = "0.1.0"
+edition = "2024"
+description = "List and extract files from local iPhone backups, and read Apple Notes in a browser"
+repository = "https://github.com/heberjones26/rusty-iBackup"
+readme = "README.md"
+license = "GPL-3.0-or-later" # required by crabapple
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+crabapple = "=0.4.8"
+flate2 = "1"
+plist = "1"
+rpassword = "7"
+rusqlite = "0.41"
+
+[dev-dependencies]
+aes-kw = "0.3.1"
+
+# Key derivation runs millions of rounds and is unusably slow unoptimised.
+[profile.dev.package."*"]
+opt-level = 3
